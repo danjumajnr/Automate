@@ -1,0 +1,5 @@
+task_id,title,owner,due_date,status
+T-101,Finalize sprint plan,Alice,2026-02-12,In Progress
+T-102,Review architecture RFC,Bob,2026-02-15,Open
+T-103,Publish weekly status,Alice,2026-02-10,Done
+T-104,Confirm UAT schedule,Charlie,2026-02-14,Blocked
